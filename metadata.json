@@ -1,0 +1,6 @@
+{
+  "name": "Smart Library System",
+  "description": "A comprehensive Smart Digital Library Management System featuring user role dashboards, book tracking, issue/return management, fine calculation, reports, and AI recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
